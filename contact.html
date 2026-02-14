@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Keams Creations</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header class="main-header">
+    <img src="keams_logo.png" width="300" alt="KEAMS CREATIONS Logo" class="logo">
+    <h1>KEAMS CREATIONS</h1>
+    <p>Your go-to place for all your graphic design needs.<br>Design your dream...Don't chase it!!</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="page-header">
+      <h1>Book Our Services</h1>
+      <p>We'd love to work with you.</p>
+    </section>
+
+    <section class="contact-info">
+      <h2>Contact Information</h2>
+      <p><strong>WhatsApp:</strong> +267 77605357 / +267 73164945</p>
+      <p><strong>Email:</strong> keamscreations@gmail.com</p>
+    </section>
+
+    <section class="booking-form">
+      <h2>Send a Booking Request</h2>
+      <form action="https://formspree.io/f/xwvnovwa" method="POST">
+        <label>Your Name</label>
+        <input type="text" name="name" required>
+
+        <label>Your Email</label>
+        <input type="email" name="email" required>
+
+        <label>Service Needed</label>
+        <select name="service">
+          <option>Photography</option>
+          <option>Videography</option>
+          <option>Graphic Design</option>
+        </select>
+
+        <label>Event Date / Deadline</label>
+        <input type="text" name="date">
+
+        <label>Message</label>
+        <textarea name="message" rows="5"></textarea>
+
+        <button type="submit">Send Booking</button>
+      </form>
+    </section>
+
+    <section class="location">
+      <h2>Our Location</h2>
+      <p>Gaborone, Botswana</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy;2025 Keams Creations. All Rights Reserved.</p>
+  </footer>
+
+  <script src="Keams.js"></script>
+</body>
+
+</html>

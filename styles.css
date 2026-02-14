@@ -1,0 +1,202 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  background: #ffffff;
+  color: #222;
+}
+
+nav {
+  background: #000;
+  color: #fff;
+  padding: 15px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: gold;
+}
+
+/* MAIN HEADER */
+.main-header {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.logo {
+  margin-bottom: 10px;
+}
+
+/* PAGE HEADER */
+.page-header {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 40px;
+}
+
+/* HERO SECTION */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: gold;
+  padding: 10px 20px;
+  color: black;
+  font-weight: bold;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+/* SECTIONS */
+section {
+  padding: 60px 10%;
+  text-align: center;
+}
+
+/* SERVICES TABLE */
+.table-container {
+  overflow-x: auto;
+}
+
+.services-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.services-table th {
+  background: black;
+  color: white;
+  padding: 15px;
+}
+
+.services-table td {
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.services-table tr:hover {
+  background: #f9f9f9;
+}
+
+/* SERVICE LISTS */
+.service-list ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.service-list li {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+/* CTA SECTION */
+.cta {
+  background: black;
+  color: white;
+  padding: 40px 20px;
+}
+
+.cta a {
+  display: inline-block;
+  margin-top: 20px;
+}
+
+/* PORTFOLIO IMAGES */
+.portfolio-design img,
+.portfolio-merch img {
+  margin: 15px;
+  border-radius: 10px;
+}
+
+/* FORM */
+form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input,
+textarea,
+select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background: gold;
+  border: none;
+  padding: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #d4af37;
+}
+
+/* FOOTER */
+footer {
+  background: #000;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  header h1,
+  header p {
+    font-size: 18px;
+  }
+
+  .hero h2 {
+    font-size: 28px;
+  }
+}
